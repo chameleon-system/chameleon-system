@@ -1,0 +1,15 @@
+{
+    "name": "esono/tools",
+    "repositories": [
+        {
+            "type": "vcs",
+            "url": "git@git.esono.de:devops/code-quality.git"
+        }
+    ],
+    "config": {
+        "gitlab-domains": ["git.esono.de"]
+    },
+    "require-dev": {
+        "esono/code-quality": "dev-main"
+    }
+}
