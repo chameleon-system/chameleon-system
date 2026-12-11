@@ -1,0 +1,5 @@
+include:
+  - project: 'devops/gitlab-ci'
+    ref: 'main'
+    file:
+      - 'release-sync.yaml'
